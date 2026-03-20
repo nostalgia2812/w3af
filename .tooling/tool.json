@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "id": "w3af",
+  "name": "w3af",
+  "hub_manifest": "https://github.com/nostalgia2812/.github/blob/claude/tooling-filing-system-uG7Gs/.tooling/tool_manifest.json",
+  "category": "web-application-testing",
+  "subcategory": "vulnerability-scanner",
+  "description": "Web Application Attack and Audit Framework - comprehensive web vulnerability scanner",
+  "language": "Python",
+  "license": "GPL-2.0",
+  "maintainer": "nostalgia2812",
+  "status": "active",
+  "priority": "high",
+  "install": {
+    "source": "git clone + pip3 install -r requirements.txt",
+    "docker": "docker pull andresriancho/w3af:latest"
+  },
+  "health_check": "test -f w3af_console && echo 'w3af available'",
+  "config_files": ["w3af.conf"],
+  "interfaces": ["console", "gui", "rest-api"],
+  "plugin_count": 200,
+  "ci_integration": ".github/workflows/tool-validation.yml",
+  "documentation": "https://github.com/nostalgia2812/.github/blob/claude/tooling-filing-system-uG7Gs/TOOLS_INDEX.md#w3af",
+  "tags": ["web-scanner", "vulnerability", "audit", "sql-injection", "xss", "automated", "high"],
+  "related_tools": ["commix", "beef"],
+  "last_updated": "2026-03-20"
+}
