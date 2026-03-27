@@ -1,0 +1,14 @@
+# Ghost AI — w3af scan profile template
+# Replace TARGET_URL with your authorized target
+plugins
+use discovery web_spider
+use audit xss sqli csrf os_commanding rfi lfi
+use output console
+use output xml_file
+output config xml_file
+set output_file /tmp/ghost_w3af_results.xml
+back
+target
+set target TARGET_URL
+back
+start

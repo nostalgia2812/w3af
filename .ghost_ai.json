@@ -1,0 +1,15 @@
+{
+  "tool": "w3af",
+  "ghost_ai_version": "1.0.0",
+  "category": "Web App Audit",
+  "description": "Web application attack and audit framework — 200+ plugins for XSS, SQLi, CSRF, OS commanding",
+  "invocation": {
+    "command": "w3af_console",
+    "profile_generator": "ghost_agent._w3af_profile(url)",
+    "note": "Ghost AI generates a .w3af profile and queues the scan"
+  },
+  "params": {
+    "url": "Target web application URL, e.g. http://target"
+  },
+  "authorization_note": "Only use against targets you own or have explicit written authorization to test."
+}
